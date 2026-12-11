@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #020812; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  font-family: "Trebuchet MS", Verdana, sans-serif; color: #dff8ff;
+  background:
+    radial-gradient(900px 520px at 18% 8%, rgba(0, 190, 255, .22), transparent 62%),
+    radial-gradient(820px 560px at 88% 92%, rgba(255, 0, 128, .16), transparent 60%),
+    linear-gradient(160deg, #03142c, #01040d 68%);
+}
+#cabinet { position: relative; width: min(100vw, calc(100vh * 16 / 9)); }
+canvas {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 18px; box-shadow: 0 24px 90px rgba(0, 0, 0, .72), 0 0 0 1px rgba(120, 235, 255, .25);
+  touch-action: none; user-select: none; -webkit-user-select: none;
+}
+#fallback { position: absolute; inset: auto 0 8px; margin: 0; text-align: center; font-size: 13px; opacity: .65; }
